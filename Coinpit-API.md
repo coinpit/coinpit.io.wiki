@@ -93,8 +93,8 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 #### Open Orders
 
-|Rest Endpoint|Description|
-|---|---|
+|Method|Rest Endpoint|Description|
+|---|---|---|
 |GET|/order|Get all my open orders|
 |GET|/order/:uuid|Get a specific order|
 |POST|/order|Create order|
@@ -104,22 +104,22 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 #### Closed Orders
 
-|Rest Endpoint|Description|
-|---|---|
+|Method|Rest Endpoint|Description|
+|---|---|---|
 |GET|/closedorder|Get all my closed orders|
 |GET|/closedorder/:uuid|Get all my closed orders|
 
 #### Cancelled Orders
 
-|Rest Endpoint|Description|
-|---|---|
+|Method|Rest Endpoint|Description|
+|---|---|---|
 |GET|/cancelledorder|Get all my cancelled orders|
 |GET|/cancelledorder/:uuid|Get all my cancelled orders|
 
 #### Order Book
 
-|Rest Endpoint|Description|
-|---|---|
+|Method|Rest Endpoint|Description|
+|---|---|---|
 |GET|/orderbook|Get order book|
 
 
