@@ -73,3 +73,44 @@ sharedSecret = ECDH(myPrivateKey, serverPublicKey)
 ```
 curl -H 'Authorization: HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk:0a9448430e631022ca75425805072ce7bad9d1f8229373fe64a479ab98a50ab3' -H 'nonce 1478041315653' https://live.coinpit.me/api/order
 ```
+
+## API endpoints
+
+In the examples below parameters are preceded by colon(:) For example, GET /order/:uuid would be accessed as
+```
+GET /order/123e4567-e89b-12d3-a456-426655440000
+```
+### Unprotected REST API endpoints
+
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/info|Get Exchange information|
+|GET|/api|Get programmatically generated api endpoints|
+|GET|/config|General Exchange configuration|
+|GET|/chart/5?instrument=BTC1| Get chart info for instrument BTC1|
+
+### Protected REST API endpoints
+
+#### Open Orders
+
+|Rest Endpoint|Description|
+|---|---|
+|GET|/order|Get all my open orders|
+|GET|/order/:uuid|Get a specific order|
+|POST|/order|Create order|
+|PUT|/order|Update Order|
+|DELETE|/order/:uuid|Delete a specific order|
+|DELETE|/order|Cancel all orders|
+
+#### Closed Orders
+|GET|/closedorder|Get all my closed orders|
+|GET|/closedorder/:uuid|Get all my closed orders|
+
+#### Cancelled Orders
+|GET|/cancelledorder|Get all my cancelled orders|
+|GET|/cancelledorder/:uuid|Get all my cancelled orders|
+
+#### Order Book
+|GET|/orderbook|Get order book|
+
+
