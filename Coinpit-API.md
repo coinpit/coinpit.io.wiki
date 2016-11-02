@@ -88,6 +88,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |GET|/api|Get programmatically generated api endpoints|
 |GET|/config|General Exchange configuration|
 |GET|/chart/5?instrument=BTC1| Get chart info for instrument BTC1|
+|GET|/spec|Get contract specs for all exchange traded instruments|
 
 ### Protected REST API endpoints
 
@@ -120,6 +121,46 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/orderbook|Get order book|
+|GET|/orderbook?instrument=BTC1|Get order book|
 
+#### Recent Trades
+
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/trade?instrument=BTC1|Get recent trades|
+
+#### Margin, Position, P&L, open orders
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/userdetails||
+
+#### Margin
+
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/margin|Get balance in margin account|
+|POST|/margin|Move coins from multisig to Margin account|
+|DELETE|/margin/:amount|Move specified amount of coins from margin account to multisig account|
+
+#### Position
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/position|Get all open positions|
+
+#### P&L
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/pnl|Get My P&L info|
+
+#### Multisig Account functions
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/withdrawtx||
+|GET|/recoverytx|Get Server signed Multisig account Recovery TX|
+
+#### Error details
+
+|Method|Rest Endpoint|Description|
+|---|---|---|
+|GET|/error/:uuid'|Get Error info|
 
