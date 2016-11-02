@@ -103,14 +103,23 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |DELETE|/order|Cancel all orders|
 
 #### Closed Orders
+
+|Rest Endpoint|Description|
+|---|---|
 |GET|/closedorder|Get all my closed orders|
 |GET|/closedorder/:uuid|Get all my closed orders|
 
 #### Cancelled Orders
+
+|Rest Endpoint|Description|
+|---|---|
 |GET|/cancelledorder|Get all my cancelled orders|
 |GET|/cancelledorder/:uuid|Get all my cancelled orders|
 
 #### Order Book
+
+|Rest Endpoint|Description|
+|---|---|
 |GET|/orderbook|Get order book|
 
 
