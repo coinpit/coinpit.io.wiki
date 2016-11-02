@@ -162,5 +162,5 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/error/:uuid'|Get Error info|
+|GET|/error/:uuid|Get Error info|
 
