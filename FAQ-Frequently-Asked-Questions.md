@@ -11,3 +11,11 @@ The sweep feature will move coins into your wallet.
 If you prefer to use electrum or other wallet that does not support QR scanning, copy the private key (at the bottom of the Current Key tab) into electrum Wallet->Private Keys->Sweep
 
 Once swept, our suggestion is to clear and create a new account and deposit into your new multisig account 
+
+## Q: I get a "failed to contact server" 
+
+If you just closed and opened your laptop, occasionally connection takes a bit longer than normal. It should fix itself in a couple of seconds. Ocassionally, VPN can cause these DNS resolution issues. Try connecting without a VPN or a different VPN
+
+## Q: I do not see my balances
+
+Your balances come straight from the blockchain (not from coinpit servers). You can always check on the blockchain to see if your balances are correct. VPN can cause issues that temporarily disrupt DNS. Try with no/other VPN.
