@@ -96,7 +96,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/order|Get all my open orders|
+|GET|[/order](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-%3A/_edit)|Get all my open orders|
 |GET|/order/:uuid|Get a specific order|
 |POST|/order|Create order|
 |PUT|/order|Update Order|
