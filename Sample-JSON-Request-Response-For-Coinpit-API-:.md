@@ -1,12 +1,11 @@
-Order API:
-Sample JSON Request:
+**Order API: Sample JSON Request:**
 {  
    "method":"GET",
    "uri":"/api/order?instrument=BTC1",
    "nonce":1480957451447
 }
 
-Sample JSON Response:
+**Order API: Sample JSON Response:**
 [  
    {  
       "uuid":"7cf5d9a0-bb0b-11e6-ad8c-feca0c133dfb",
