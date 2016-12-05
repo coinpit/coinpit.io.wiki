@@ -1,4 +1,4 @@
-## {anchor: Order}Order API: Sample JSON Request:
+## Order API: Sample JSON Request:
 ```JSON
 {  
    "method":"GET",
