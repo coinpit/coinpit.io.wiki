@@ -1,4 +1,3 @@
-{anchor:Order API}
 ## Order API: Sample JSON Request:
 ```JSON
 {  
