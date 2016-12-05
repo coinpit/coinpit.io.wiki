@@ -19,3 +19,9 @@ If you just closed and opened your laptop, occasionally connection takes a bit l
 ## Q: I do not see my balances
 
 Your balances come straight from the blockchain (not from coinpit servers). You can always check on the blockchain to see if your balances are correct. VPN can cause issues that temporarily disrupt DNS. Try with no/other VPN.
+
+## Q: How long does it take for unsettled P&L to become confirmed so I can withdraw my profit?
+
+Unsettled P&L is settled everyday at 3:15 UTC. The settlement transaction confirms usually within 30 mins and is ready for withdrawal.
+
+Occasionally some of the P&L is not settled due to dust outputs or other reasons. This amount is usually settled on the next day
