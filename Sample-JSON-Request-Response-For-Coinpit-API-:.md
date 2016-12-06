@@ -1,3 +1,128 @@
+<a name="config"></a>
+<a name="pnl"></a>
+## Pnl : Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/pnl",
+   "nonce":1480947263028
+}
+```
+## Pnl : Sample JSON Response
+```JSON
+{  
+   "pnl":{  
+      "userid":"mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+      "accountid":"2N8cxuZkeqMjufhP21M1hZexaPT2F8DZ87r",
+      "pnl":-18132500,
+      "commission":242500
+   }
+}
+```
+<a name="config"></a>
+## Config: Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/config",
+   "nonce":1480947267895
+}
+```
+## Config : Sample JSON Response
+```JSON
+{  
+   "instrument":{  
+      "BTC1":{  
+         "symbol":"BTC1",
+         "commission":10000,
+         "reward":-2500,
+         "margin":2100000,
+         "stopcushion":1,
+         "stopprice":1,
+         "targetprice":2,
+         "crossMarginInitialStop":10,
+         "ticksize":1,
+         "ticksperpoint":10,
+         "tickvalue":10000,
+         "bandUpperLimit":2,
+         "bandLowerLimit":2,
+         "introducerReward":500,
+         "introducedReward":1000,
+         "rewardsCalculationInterval":1440,
+         "minMarketStop":1.6,
+         "minLimitStop":1.6,
+         "uplDecimalPlaces":4
+      }
+   },
+   "default":{  
+      "instrument":"BTC1"
+   },
+   "network":"testnet",
+   "maxInputs":50,
+   "sendFundsTXfee":50000,
+   "sendFundsMaxTXfee":1000000,
+   "recoveryFeePerKB":25000,
+   "minimumFee":50000,
+   "maximumFee":150000,
+   "feePerKB":50000,
+   "feeCheckInterval":3600000,
+   "feeChangeTolerance":0.05,
+   "marginFeeThreshold":0.9,
+   "sliceSize":10000000,
+   "bitcoinDust":5430,
+   "sliceThreshold":10,
+   "reservedTicks":2,
+   "maxOrdersCreateUpdate":100,
+   "maxPositionsMerge":40,
+   "blockchainapi":{  
+      "provider":"insight",
+      "uri":"https://insight.coinpit.me/insight-api",
+      "socketuri":"https://insight.coinpit.me"
+   },
+   "links":{  
+      "blockcypher":"https://live.blockcypher.com/btc-testnet",
+      "blockexplorer":"https://testnet.blockexplorer.com",
+      "blocktrail":"https://www.blocktrail.com/tBTC"
+   },
+   "geofence":{  
+      "block":[  
+         "UM"
+      ],
+      "valid":[  
+
+      ]
+   },
+   "noSignup":false
+}
+```
+<a name="info"></a>
+## Info : Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/info",
+   "nonce":1480947267135
+}
+```
+## Info : Sample JSON Response
+```JSON
+{  
+   "BTC1":{  
+      "vol24H":{  
+         "qty":152,
+         "btc":115.8483,
+         "instrument":"BTC1"
+      },
+      "openInterest":{  
+         "qty":7,
+         "btc":5.261,
+         "instrument":"BTC1"
+      },
+      "lastPrice":751.7,
+      "indexPrice":748.6
+   }
+}
+```
 <a name="userdetails"></a>
 ## UserDetails : Sample JSON Request
 ```JSON
