@@ -1,4 +1,64 @@
 <a name="position"></a>
+## Spec: Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/spec",
+   "nonce":1480947264503
+}
+```
+## Spec: Sample JSON Response
+```JSON
+{  
+   "instruments":{  
+      "all":{  
+         "Trading Hours":"24x7x365",
+         "Listed Contracts":"Continuous",
+         "Settlement Method":"Financial",
+         "Termination of trading":"None, Automatic rollover",
+         "Settlement Procedure":"P&L Equivalent BTC credited/debited to account",
+         "Position Limits":"None at present. May be instituted as needed",
+         "Price Limit or circuit":"None at present. May be instituted as needed"
+      },
+      "BTC1":{  
+         "Contract Unit":"BTC/USD",
+         "Minimum price fluctuation":"0.1 USD = 0.0001 BTC",
+         "Quote currency":"USD",
+         "Type":"Quanto",
+         "Margin & PNL currency":"BTC",
+         "BTC value of 1 contract":"Price &times; 0.001 BTC",
+         "USD value of 1 contract":"Price² &times; 0.001 BTC",
+         "BTC P&L of 1 contract":"(SellPrice - BuyPrice) &times; 0.001 BTC",
+         "Approx Leverage":"Price &times; 0.001 BTC / Margin<br> Example: 422 &times; 0.001 / (0.0001 &times; 20) = 211 <br>approx. Price &times; 10/(stop_ticks+10)",
+         "Spot Anchor Price":"Spot anchor price is median of OKCoin, BitFinex and Bitstamp BTC/USD real-time spot price"
+      }
+   },
+   "parameter":{  
+      "BTC1":{  
+         "symbol":"BTC1",
+         "commission":10000,
+         "reward":-2500,
+         "margin":2100000,
+         "stopcushion":1,
+         "stopprice":1,
+         "targetprice":2,
+         "crossMarginInitialStop":10,
+         "ticksize":1,
+         "ticksperpoint":10,
+         "tickvalue":10000,
+         "bandUpperLimit":2,
+         "bandLowerLimit":2,
+         "introducerReward":500,
+         "introducedReward":1000,
+         "rewardsCalculationInterval":1440,
+         "minMarketStop":1.6,
+         "minLimitStop":1.6,
+         "uplDecimalPlaces":4
+      }
+   }
+}
+```
+<a name="position"></a>
 ## Position : Sample JSON Request
 ```JSON{  
    "method":"GET",
