@@ -1139,3 +1139,16 @@
    ]
 }
 ```
+<a name="withdrawtx"></a>
+## WithdrawTx : Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/withdrawtx",
+   "nonce":1480947263776
+}
+```
+## WithdrawTx : Sample JSON Response
+```JSON
+
+````
