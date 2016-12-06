@@ -121,7 +121,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[[/orderbook?instrument=BTC1|Sample JSON Request Response For Coinpit API :]]|Get order book|
+|GET|[/orderbook?instrument=BTC1](#orderbook) |Get order book|
 
 #### Recent Trades
 
