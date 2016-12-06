@@ -776,7 +776,7 @@
 }
 ```
 <a name="order"></a>
-## Order API: Sample JSON Request:
+## Order : Sample JSON Request:
 ```JSON
 {  
    "method":"GET",
@@ -785,7 +785,7 @@
 }
 ```
 
-## Order API: Sample JSON Response:
+## Order : Sample JSON Response:
 ```JSON
 [  
    {  
