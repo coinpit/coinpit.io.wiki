@@ -88,7 +88,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |GET|/api|Get programmatically generated api endpoints|
 |GET|/config|General Exchange configuration|
 |GET|/chart/5?instrument=BTC1| Get chart info for instrument BTC1|
-|GET|/spec|Get contract specs for all exchange traded instruments|
+|GET|[/spec](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#spec)|Get contract specs for all exchange traded instruments|
 
 ### Protected REST API endpoints
 
@@ -132,7 +132,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 #### Margin, Position, P&L, open orders
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/userdetails||
+|GET|[/userdetails](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#userdetails)|
 
 #### Margin
 
