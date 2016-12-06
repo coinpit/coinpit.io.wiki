@@ -84,9 +84,9 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/info|Get Exchange information|
+|GET|[/info](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#info)|Get Exchange information|
 |GET|/api|Get programmatically generated api endpoints|
-|GET|/config|General Exchange configuration|
+|GET|[/config](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#config)|General Exchange configuration|
 |GET|/chart/5?instrument=BTC1| Get chart info for instrument BTC1|
 |GET|[/spec](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#spec)|Get contract specs for all exchange traded instruments|
 
@@ -127,7 +127,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/trade?instrument=BTC1|Get recent trades|
+|GET|[/trade?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#trade)|Get recent trades|
 
 #### Margin, Position, P&L, open orders
 |Method|Rest Endpoint|Description|
@@ -150,7 +150,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 #### P&L
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/pnl|Get My P&L info|
+|GET|[/pnl](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#pnl)|Get My P&L info|
 
 #### Multisig Account functions
 |Method|Rest Endpoint|Description|
