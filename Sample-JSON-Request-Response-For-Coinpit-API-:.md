@@ -1,3 +1,24 @@
+<a name="position"></a>
+## Position : Sample JSON Request
+```JSON{  
+   "method":"GET",
+   "uri":"/api/position",
+   "nonce":1480965622146
+}
+```
+## Position : Sample JSON Response
+```JSON
+{  
+   "BTC1":{  
+      "userid":"mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+      "instrument":"BTC1",
+      "averagePrice":752.175,
+      "quantity":4,
+      "entryAmount":-3008.7,
+      "commission":0
+   }
+}
+```
 <a name="margin"></a>
 ## Margin : Sample JSON Request
 ```JSON
