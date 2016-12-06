@@ -1,4 +1,32 @@
-<a name="position"></a>
+<a name="userdetails"></a>
+## UserDetails : Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/userdetails",
+   "nonce":1480947266323
+}
+```
+## UserDetails : Sample JSON Response
+```JSON
+{  
+   "orders":[  
+
+   ],
+   "positions":{  
+
+   },
+   "pnl":{  
+      "userid":"mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+      "accountid":"2N8cxuZkeqMjufhP21M1hZexaPT2F8DZ87r",
+      "pnl":-18132500,
+      "commission":242500
+   },
+   "margin":67350920,
+   "displayMargin":67350920
+}
+```
+<a name="spec"></a>
 ## Spec: Sample JSON Request
 ```JSON
 {  
