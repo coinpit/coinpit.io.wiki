@@ -1,3 +1,18 @@
+<a name="margin"></a>
+## Margin : Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/margin",
+   "nonce":1480947261484
+}
+```
+## Margin : Sample JSON Response
+```JSON
+{  
+   "value":67350920
+}
+```
 <a name="order"></a>
 ## Order API: Sample JSON Request:
 ```JSON
