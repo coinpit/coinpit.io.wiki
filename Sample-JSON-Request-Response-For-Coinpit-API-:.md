@@ -1,4 +1,3 @@
-<a name="config"></a>
 <a name="pnl"></a>
 ## Pnl : Sample JSON Request
 ```JSON
