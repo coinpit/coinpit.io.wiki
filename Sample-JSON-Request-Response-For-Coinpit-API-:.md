@@ -1,3 +1,18 @@
+<a name="recoverytx"></a>
+## RecoveryTx : Sample JSON Request
+```JSON
+{  
+   "method":"GET",
+   "uri":"/api/recoverytx",
+   "nonce":1480947265266
+}
+```
+## RecoveryTx : Sample JSON Response
+```JSON
+{  
+   "tx":"01000000018d348442ac8fa041d6bf9bf1f99f701e2d46f703d7f90f3bbc3fb6e1c39865c2020000009300483045022100ae2678cb72ae04da31dce7867f02da35a16a352f838857dfa96567ed457635f702203fa6c8d610ed3cdd31821b00145408ffceab7c6a127d69a45fac6a8d4a185d2c010047522102453b9f78cf1d254840c8a7b87a058a665db0c1c51cc3edd33ff0ef3be98fb6842102babd831e59837b55a1e37ee48bcc928516c72baabff06afdfb0ab963b826414652aeffffffff017a2de400000000001976a9146b3fdb05dcf753ccbb377371beeba58d6c263a1788ac00000000"
+}
+```
 <a name="pnl"></a>
 ## Pnl : Sample JSON Request
 ```JSON
