@@ -156,7 +156,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |Method|Rest Endpoint|Description|
 |---|---|---|
 |GET|/withdrawtx||
-|GET|/recoverytx|Get Server signed Multisig account Recovery TX|
+|GET|[/recoverytx](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#recoverytx)|Get Server signed Multisig account Recovery TX|
 
 #### Error details
 
