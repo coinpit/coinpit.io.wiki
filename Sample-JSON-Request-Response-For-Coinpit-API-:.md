@@ -1,5 +1,5 @@
 <a name="trade"></a>
-## Trade : Sample JSON Request
+## GET /trade
 ```JSON
 {  
    "method":"GET",
@@ -7,7 +7,7 @@
    "nonce":1480969964458
 }
 ```
-## Trade : Sample JSON Response
+## GET /trade Response
 ```JSON
 [  
    {  
@@ -29,431 +29,11 @@
       "date":1480915777,
       "price":750.7,
       "volume":4
-   },
-   {  
-      "date":1480915776,
-      "price":750.8,
-      "volume":1
-   },
-   {  
-      "date":1480915776,
-      "price":750.8,
-      "volume":5
-   },
-   {  
-      "date":1480915776,
-      "price":750.8,
-      "volume":5
-   },
-   {  
-      "date":1480915775,
-      "price":750.8,
-      "volume":4
-   },
-   {  
-      "date":1480915738,
-      "price":754.8,
-      "volume":1
-   },
-   {  
-      "date":1480912939,
-      "price":758,
-      "volume":5
-   },
-   {  
-      "date":1480912939,
-      "price":758,
-      "volume":5
-   },
-   {  
-      "date":1480912938,
-      "price":758,
-      "volume":4
-   },
-   {  
-      "date":1480912938,
-      "price":758,
-      "volume":1
-   },
-   {  
-      "date":1480912937,
-      "price":758,
-      "volume":3
-   },
-   {  
-      "date":1480912937,
-      "price":758,
-      "volume":1
-   },
-   {  
-      "date":1480912937,
-      "price":758,
-      "volume":1
-   },
-   {  
-      "date":1480912936,
-      "price":758,
-      "volume":1
-   },
-   {  
-      "date":1480912708,
-      "price":756.5,
-      "volume":1
-   },
-   {  
-      "date":1480912707,
-      "price":756.6,
-      "volume":5
-   },
-   {  
-      "date":1480912707,
-      "price":756.6,
-      "volume":4
-   },
-   {  
-      "date":1480912641,
-      "price":758.1,
-      "volume":1
-   },
-   {  
-      "date":1480912207,
-      "price":759.5,
-      "volume":1
-   },
-   {  
-      "date":1480912202,
-      "price":759.5,
-      "volume":1
-   },
-   {  
-      "date":1480912158,
-      "price":758.4,
-      "volume":1
-   },
-   {  
-      "date":1480912115,
-      "price":758.4,
-      "volume":1
-   },
-   {  
-      "date":1480912107,
-      "price":758.4,
-      "volume":1
-   },
-   {  
-      "date":1480911562,
-      "price":758.5,
-      "volume":1
-   },
-   {  
-      "date":1480911561,
-      "price":758.9,
-      "volume":1
-   },
-   {  
-      "date":1480911561,
-      "price":759.2,
-      "volume":1
-   },
-   {  
-      "date":1480909858,
-      "price":761,
-      "volume":1
-   },
-   {  
-      "date":1480909858,
-      "price":761,
-      "volume":1
-   },
-   {  
-      "date":1480895101,
-      "price":767.5,
-      "volume":4
-   },
-   {  
-      "date":1480895100,
-      "price":767.5,
-      "volume":5
-   },
-   {  
-      "date":1480895100,
-      "price":767.5,
-      "volume":5
-   },
-   {  
-      "date":1480895100,
-      "price":767.5,
-      "volume":5
-   },
-   {  
-      "date":1480895099,
-      "price":767.5,
-      "volume":5
-   },
-   {  
-      "date":1480895099,
-      "price":767.5,
-      "volume":5
-   },
+   },  
    {  
       "date":1480895098,
       "price":767.5,
       "volume":2
-   },
-   {  
-      "date":1480895098,
-      "price":767.5,
-      "volume":5
-   },
-   {  
-      "date":1480895097,
-      "price":767.5,
-      "volume":3
-   },
-   {  
-      "date":1480895097,
-      "price":767.5,
-      "volume":3
-   },
-   {  
-      "date":1480895096,
-      "price":767.5,
-      "volume":1
-   },
-   {  
-      "date":1480895096,
-      "price":767.4,
-      "volume":1
-   },
-   {  
-      "date":1480895051,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895049,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895049,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895048,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895045,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895044,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895029,
-      "price":766.3,
-      "volume":1
-   },
-   {  
-      "date":1480895028,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895027,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895024,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895024,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895023,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895022,
-      "price":766.2,
-      "volume":1
-   },
-   {  
-      "date":1480895022,
-      "price":766.2,
-      "volume":1
-   },
-   {  
-      "date":1480895021,
-      "price":766.3,
-      "volume":1
-   },
-   {  
-      "date":1480895020,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895019,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895018,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895017,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895016,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895014,
-      "price":766.3,
-      "volume":1
-   },
-   {  
-      "date":1480895013,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895011,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895009,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895007,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895005,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895003,
-      "price":766.3,
-      "volume":1
-   },
-   {  
-      "date":1480895001,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480895000,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894999,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894997,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894996,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894995,
-      "price":766.3,
-      "volume":1
-   },
-   {  
-      "date":1480894994,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894993,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894992,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894990,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894988,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894986,
-      "price":766.3,
-      "volume":1
-   },
-   {  
-      "date":1480894975,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894971,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894920,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894916,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480894906,
-      "price":766.4,
-      "volume":1
-   },
-   {  
-      "date":1480819548,
-      "price":766,
-      "volume":1
-   },
-   {  
-      "date":1480819548,
-      "price":766,
-      "volume":1
    },  
    {  
       "date":1480496266,
@@ -463,7 +43,7 @@
 ]
 ```
 <a name="recoverytx"></a>
-## RecoveryTx : Sample JSON Request
+## GET /recoverytx 
 ```JSON
 {  
    "method":"GET",
@@ -471,14 +51,14 @@
    "nonce":1480947265266
 }
 ```
-## RecoveryTx : Sample JSON Response
+## GET /recoverytx Response
 ```JSON
 {  
    "tx":"01000000018d348442ac8fa041d6bf9bf1f99f701e2d46f703d7f90f3bbc3fb6e1c39865c2020000009300483045022100ae2678cb72ae04da31dce7867f02da35a16a352f838857dfa96567ed457635f702203fa6c8d610ed3cdd31821b00145408ffceab7c6a127d69a45fac6a8d4a185d2c010047522102453b9f78cf1d254840c8a7b87a058a665db0c1c51cc3edd33ff0ef3be98fb6842102babd831e59837b55a1e37ee48bcc928516c72baabff06afdfb0ab963b826414652aeffffffff017a2de400000000001976a9146b3fdb05dcf753ccbb377371beeba58d6c263a1788ac00000000"
 }
 ```
 <a name="pnl"></a>
-## /pnl
+## GET /pnl
 ```JSON
 {  
    "method":"GET",
@@ -486,7 +66,7 @@
    "nonce":1480947263028
 }
 ```
-## /pnl Response
+## GET /pnl Response
 ```JSON
 {  
    "pnl":{  
@@ -498,7 +78,7 @@
 }
 ```
 <a name="config"></a>
-## /config
+## GET /config
 ```JSON
 {  
    "method":"GET",
@@ -506,7 +86,7 @@
    "nonce":1480947267895
 }
 ```
-## /config Response
+## GET /config Response
 ```JSON
 {  
    "instrument":{  
@@ -574,7 +154,7 @@
 }
 ```
 <a name="info"></a>
-## Info : Sample JSON Request
+## GET /info
 ```JSON
 {  
    "method":"GET",
@@ -582,7 +162,7 @@
    "nonce":1480947267135
 }
 ```
-## Info : Sample JSON Response
+## GET /info Response
 ```JSON
 {  
    "BTC1":{  
@@ -602,7 +182,7 @@
 }
 ```
 <a name="userdetails"></a>
-## UserDetails : Sample JSON Request
+## GET /userdetails
 ```JSON
 {  
    "method":"GET",
@@ -610,7 +190,7 @@
    "nonce":1480947266323
 }
 ```
-## UserDetails : Sample JSON Response
+## GET /userdetails Response
 ```JSON
 {  
    "orders":[  
