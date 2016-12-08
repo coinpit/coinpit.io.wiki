@@ -127,36 +127,36 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/trade?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#trade)|Get recent trades|
+|GET|[/trade?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#trade)|Get recent trades|
 
 #### Margin, Position, P&L, open orders
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/userdetails](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#userdetails)|
+|GET|[/userdetails](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#userdetails)|
 
 #### Margin
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/margin](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#margin)|Get balance in margin account|
+|GET|[/margin](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#margin)|Get balance in margin account|
 |POST|/margin|Move coins from multisig to Margin account|
 |DELETE|/margin/:amount|Move specified amount of coins from margin account to multisig account|
 
 #### Position
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/position](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#position)|Get all open positions|
+|GET|[/position](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#position)|Get all open positions|
 
 #### P&L
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/pnl](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#pnl)|Get My P&L info|
+|GET|[/pnl](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#pnl)|Get My P&L info|
 
 #### Multisig Account functions
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/withdrawtx](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#withdrawtx)||
-|GET|[/recoverytx](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#recoverytx)|Get Server signed Multisig account Recovery TX|
+|GET|[/withdrawtx](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#withdrawtx)||
+|GET|[/recoverytx](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#recoverytx)|Get Server signed Multisig account Recovery TX|
 
 #### Error details
 
