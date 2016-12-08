@@ -210,7 +210,7 @@
 }
 ```
 <a name="spec"></a>
-## Spec: Sample JSON Request
+## GET /spec
 ```JSON
 {  
    "method":"GET",
@@ -218,7 +218,7 @@
    "nonce":1480947264503
 }
 ```
-## Spec: Sample JSON Response
+## GET /spec Response
 ```JSON
 {  
    "instruments":{  
@@ -270,14 +270,14 @@
 }
 ```
 <a name="position"></a>
-## Position : Sample JSON Request
+## GET /position
 ```JSON{  
    "method":"GET",
    "uri":"/api/position",
    "nonce":1480965622146
 }
 ```
-## Position : Sample JSON Response
+## GET /position Response
 ```JSON
 {  
    "BTC1":{  
@@ -291,7 +291,7 @@
 }
 ```
 <a name="margin"></a>
-## Margin : Sample JSON Request
+## GET /margin
 ```JSON
 {  
    "method":"GET",
@@ -299,14 +299,14 @@
    "nonce":1480947261484
 }
 ```
-## Margin : Sample JSON Response
+## GET /margin Response
 ```JSON
 {  
    "value":67350920
 }
 ```
 <a name="order"></a>
-## Order : Sample JSON Request:
+## GET /order
 ```JSON
 {  
    "method":"GET",
@@ -315,7 +315,7 @@
 }
 ```
 
-## Order : Sample JSON Response:
+## GET /order Response:
 ```JSON
 [  
    {  
@@ -373,7 +373,7 @@
 ]
 ```
 <a name="orderbook"></a>
-## OrderBook: Sample JSON Request
+## GET /orderbook
 ```JSON
 {  
    "method":"GET",
@@ -382,7 +382,7 @@
 }
 ```
 
-## OrderBook: Sample JSON Response
+## GET /orderbook Response
 ```JSON
 {  
    "bid":748,
@@ -670,7 +670,7 @@
 }
 ```
 <a name="withdrawtx"></a>
-## WithdrawTx : Sample JSON Request
+## GET /withdrawtx 
 ```JSON
 {  
    "method":"GET",
@@ -678,7 +678,7 @@
    "nonce":1480947263776
 }
 ```
-## WithdrawTx : Sample JSON Response
+## GET /withdrawtx Response
 ```JSON
 
 ````
