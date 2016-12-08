@@ -84,11 +84,11 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/info](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#info)|Get Exchange information|
+|GET|[/info](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#info)|Get Exchange information|
 |GET|/api|Get programmatically generated api endpoints|
-|GET|[/config](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#config)|General Exchange configuration|
+|GET|[/config](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#config)|General Exchange configuration|
 |GET|/chart/5?instrument=BTC1| Get chart info for instrument BTC1|
-|GET|[/spec](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#spec)|Get contract specs for all exchange traded instruments|
+|GET|[/spec](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#spec)|Get contract specs for all exchange traded instruments|
 
 ### Protected REST API endpoints
 
@@ -96,7 +96,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/order](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#order)|Get all my open orders|
+|GET|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#order)|Get all my open orders|
 |GET|/order/:uuid|Get a specific order|
 |POST|/order|Create order|
 |PUT|/order|Update Order|
@@ -121,7 +121,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/orderbook?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Sample-JSON-Request-Response-For-Coinpit-API-:#orderbook) |Get order book|
+|GET|[/orderbook?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#orderbook) |Get order book|
 
 #### Recent Trades
 
