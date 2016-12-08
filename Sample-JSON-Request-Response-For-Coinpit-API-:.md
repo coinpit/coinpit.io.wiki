@@ -454,57 +454,7 @@
       "date":1480819548,
       "price":766,
       "volume":1
-   },
-   {  
-      "date":1480819547,
-      "price":766,
-      "volume":1
-   },
-   {  
-      "date":1480530589,
-      "price":742.1,
-      "volume":2
-   },
-   {  
-      "date":1480530588,
-      "price":742,
-      "volume":5
-   },
-   {  
-      "date":1480530588,
-      "price":742.1,
-      "volume":3
-   },
-   {  
-      "date":1480530339,
-      "price":743.2,
-      "volume":1
-   },
-   {  
-      "date":1480530339,
-      "price":743.2,
-      "volume":5
-   },
-   {  
-      "date":1480530338,
-      "price":743.2,
-      "volume":4
-   },
-   {  
-      "date":1480496268,
-      "price":739.9,
-      "volume":1
-   },
-   {  
-      "date":1480496267,
-      "price":739.9,
-      "volume":5
-   },
-   {  
-      "date":1480496267,
-      "price":739.9,
-      "volume":5
-   },
+   },  
    {  
       "date":1480496266,
       "price":739.9,
@@ -528,7 +478,7 @@
 }
 ```
 <a name="pnl"></a>
-## Pnl : Sample JSON Request
+## /pnl
 ```JSON
 {  
    "method":"GET",
@@ -536,7 +486,7 @@
    "nonce":1480947263028
 }
 ```
-## Pnl : Sample JSON Response
+## /pnl Response
 ```JSON
 {  
    "pnl":{  
@@ -548,7 +498,7 @@
 }
 ```
 <a name="config"></a>
-## Config: Sample JSON Request
+## /config
 ```JSON
 {  
    "method":"GET",
@@ -556,7 +506,7 @@
    "nonce":1480947267895
 }
 ```
-## Config : Sample JSON Response
+## /config Response
 ```JSON
 {  
    "instrument":{  
