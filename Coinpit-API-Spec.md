@@ -1,5 +1,6 @@
 <a name="trade"></a>
 ## GET /trade
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -7,7 +8,7 @@
    "nonce":1480947260712
 }
 ```
-## GET /trade Response
+### Response
 ```JSON
 [  
    {  
@@ -44,6 +45,7 @@
 ```
 <a name="recoverytx"></a>
 ## GET /recoverytx 
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -51,7 +53,7 @@
    "nonce":1480947265266
 }
 ```
-## GET /recoverytx Response
+### Response
 ```JSON
 {  
    "tx":"01000000018d348442ac8fa041d6bf9bf1f99f701e2d46f703d7f90f3bbc3fb6e1c39865c2020000009300483045022100ae2678cb72ae04da31dce7867f02da35a16a352f838857dfa96567ed457635f702203fa6c8d610ed3cdd31821b00145408ffceab7c6a127d69a45fac6a8d4a185d2c010047522102453b9f78cf1d254840c8a7b87a058a665db0c1c51cc3edd33ff0ef3be98fb6842102babd831e59837b55a1e37ee48bcc928516c72baabff06afdfb0ab963b826414652aeffffffff017a2de400000000001976a9146b3fdb05dcf753ccbb377371beeba58d6c263a1788ac00000000"
@@ -59,6 +61,7 @@
 ```
 <a name="pnl"></a>
 ## GET /pnl
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -66,7 +69,7 @@
    "nonce":1480947263028
 }
 ```
-## GET /pnl Response
+### Response
 ```JSON
 {  
    "pnl":{  
@@ -79,6 +82,7 @@
 ```
 <a name="config"></a>
 ## GET /config
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -86,7 +90,7 @@
    "nonce":1480947267895
 }
 ```
-## GET /config Response
+### Response
 ```JSON
 {  
    "instrument":{  
@@ -155,6 +159,7 @@
 ```
 <a name="info"></a>
 ## GET /info
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -162,7 +167,7 @@
    "nonce":1480947267135
 }
 ```
-## GET /info Response
+### Response
 ```JSON
 {  
    "BTC1":{  
@@ -183,6 +188,7 @@
 ```
 <a name="userdetails"></a>
 ## GET /userdetails
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -190,7 +196,7 @@
    "nonce":1480947266323
 }
 ```
-## GET /userdetails Response
+### Response
 ```JSON
 {  
    "orders":[  
@@ -211,6 +217,7 @@
 ```
 <a name="spec"></a>
 ## GET /spec
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -218,7 +225,7 @@
    "nonce":1480947264503
 }
 ```
-## GET /spec Response
+### Response
 ```JSON
 {  
    "instruments":{  
@@ -271,13 +278,14 @@
 ```
 <a name="position"></a>
 ## GET /position
+### Request
 ```JSON{  
    "method":"GET",
    "uri":"/api/position",
    "nonce":1480965622146
 }
 ```
-## GET /position Response
+### Response
 ```JSON
 {  
    "BTC1":{  
@@ -292,6 +300,7 @@
 ```
 <a name="margin"></a>
 ## GET /margin
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -299,7 +308,7 @@
    "nonce":1480947261484
 }
 ```
-## GET /margin Response
+### Response
 ```JSON
 {  
    "value":67350920
@@ -307,6 +316,7 @@
 ```
 <a name="order"></a>
 ## GET /order
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -315,7 +325,7 @@
 }
 ```
 
-## GET /order Response:
+### Response:
 ```JSON
 [  
    {  
@@ -374,6 +384,7 @@
 ```
 <a name="orderbook"></a>
 ## GET /orderbook
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -381,8 +392,7 @@
    "nonce":1480947259178
 }
 ```
-
-## GET /orderbook Response
+### Response
 ```JSON
 {  
    "bid":748,
@@ -671,6 +681,7 @@
 ```
 <a name="withdrawtx"></a>
 ## GET /withdrawtx 
+### Request
 ```JSON
 {  
    "method":"GET",
@@ -678,7 +689,7 @@
    "nonce":1480947263776
 }
 ```
-## GET /withdrawtx Response
+### Response
 ```JSON
 
 ````
