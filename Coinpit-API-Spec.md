@@ -4,7 +4,7 @@
 {  
    "method":"GET",
    "uri":"/api/trade?instrument=BTC1",
-   "nonce":1480969964458
+   "nonce":1480947260712
 }
 ```
 ## GET /trade Response
