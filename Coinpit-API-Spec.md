@@ -1005,13 +1005,15 @@
 ## GET /withdrawtx 
 ### Request
 ```JSON
-{  
-   "method":"GET",
-   "uri":"/api/withdrawtx",
-   "nonce":1480947263776
+{
+  "method": "POST",
+  "uri": "/api/withdrawtx",
+  "nonce": 1481654361400
 }
 ```
 ### Response
 ```JSON
-
+{
+  "txid": "67b69d42fd8f6c7e233513513642110e81a6fd4ae6f1b70f07f49d803cc2c274"
+}
 ````
