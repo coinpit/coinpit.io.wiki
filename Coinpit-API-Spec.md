@@ -1002,7 +1002,7 @@
 }
 ```
 <a name="withdrawtx"></a>
-## GET /withdrawtx 
+## POST /withdrawtx 
 ### Request
 ```JSON
 {
