@@ -107,7 +107,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/closedorder|Get all my closed orders|
+|GET|[/closedorder](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#closedorder)|Get all my closed orders|
 |GET|/closedorder/:uuid|Get specific closed order|
 
 #### Cancelled Orders
