@@ -166,7 +166,7 @@
     "crossMargin": false
   }
 ]
-
+```
 <a name="trade"></a>
 ## GET /trade
 ### Request
