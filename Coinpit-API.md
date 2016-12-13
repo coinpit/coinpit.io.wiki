@@ -114,7 +114,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|/cancelledorder|Get all my cancelled orders|
+|GET|[/cancelledorder](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#cancelledorder)|Get all my cancelled orders|
 |GET|/cancelledorder/:uuid|Get specific cancelled order|
 
 #### Order Book
