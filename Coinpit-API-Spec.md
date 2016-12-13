@@ -1,5 +1,5 @@
-<a name="closedorder"></a>
-## GET /closedorder
+<a name="cancelledorder"></a>
+## GET /cancelledorder
 ### Request
 ```JSON
 {
