@@ -4,6 +4,159 @@
 ```JSON
 {
   "method": "GET",
+  "uri": "/api/cancelledorder?instrument=BTC1",
+  "nonce": 1481653294715
+}
+```
+### Response
+```JSON
+[
+  {
+    "uuid": "8a1cbe40-bb0c-11e6-b56f-e850d46d696a",
+    "userid": "mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+    "side": "sell",
+    "quantity": 2,
+    "filled": 0,
+    "cancelled": 2,
+    "price": 745,
+    "averagePrice": 0,
+    "entryTime": 1480957321252323,
+    "eventTime": 1480957321696555,
+    "status": "cancelled",
+    "entryOrder": {},
+    "orderType": "LMT",
+    "stopPrice": 2.7,
+    "targetPrice": "NONE",
+    "clientid": "89064530-bb0c-11e6-b1b0-31a3e9373a6c",
+    "instrument": "BTC1",
+    "reason": "Cancelled self-matching order",
+    "commission": 10000,
+    "reward": -2500,
+    "cushion": 1,
+    "reservedTicks": 2,
+    "crossMargin": false
+  },
+  {
+    "uuid": "32e11200-baa5-11e6-a434-3f7d9d3258be",
+    "userid": "mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+    "side": "sell",
+    "quantity": 21,
+    "filled": 0,
+    "cancelled": 21,
+    "price": "NONE",
+    "averagePrice": 0,
+    "entryTime": 1480912936736294,
+    "eventTime": 1480915778195181,
+    "status": "cancelled",
+    "entryOrder": {
+      "1f0c2a80-baa5-11e6-9558-951ab84e8daa": 1
+    },
+    "orderType": "TGT",
+    "stopPrice": 6.6,
+    "targetPrice": "NONE",
+    "instrument": "BTC1",
+    "oco": "32e0eaf0-baa5-11e6-bb13-65d0268ef8f6",
+    "entryPrice": 758,
+    "entryPrices": [
+      758,
+      758,
+      758,
+      758,
+      758,
+      758
+    ],
+    "entryAmounts": [
+      15918,
+      12886,
+      9096,
+      5306,
+      4548,
+      1516
+    ],
+    "entryAmount": 0,
+    "commission": 10000,
+    "reward": -2500,
+    "cushion": 1,
+    "reservedTicks": 2,
+    "crossMargin": false
+  },
+  {
+    "uuid": "80014020-baa3-11e6-b423-f75f085cca6a",
+    "userid": "mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+    "side": "sell",
+    "quantity": 1,
+    "filled": 0,
+    "cancelled": 1,
+    "price": 770,
+    "averagePrice": 0,
+    "entryTime": 1480912302259708,
+    "eventTime": 1480912641177914,
+    "status": "cancelled",
+    "entryOrder": {
+      "7fd3c780-baa3-11e6-a50e-8b6fc221fc51": 1
+    },
+    "orderType": "TGT",
+    "stopPrice": 6.6,
+    "targetPrice": "NONE",
+    "instrument": "BTC1",
+    "oco": "80011910-baa3-11e6-8907-736af9d94f2e",
+    "entryPrice": 759.5,
+    "entryPrices": [
+      759.5
+    ],
+    "entryAmounts": [
+      759.5
+    ],
+    "entryAmount": 0,
+    "commission": 10000,
+    "reward": -2500,
+    "cushion": 1,
+    "reservedTicks": 2,
+    "crossMargin": false
+  },
+  {
+    "uuid": "62cbd561-baa3-11e6-8a90-403146e9015d",
+    "userid": "mqJ36LnDCjRavP1wwsieBTxHAb9R5grwsy",
+    "side": "buy",
+    "quantity": 1,
+    "filled": 0,
+    "cancelled": 1,
+    "price": "NONE",
+    "averagePrice": 0,
+    "entryTime": 1480912158135052,
+    "eventTime": 1480912203072774,
+    "status": "cancelled",
+    "entryOrder": {
+      "629fbc50-baa3-11e6-a9f5-5138da94a0f7": 1
+    },
+    "orderType": "TGT",
+    "stopPrice": 6.6,
+    "targetPrice": "NONE",
+    "instrument": "BTC1",
+    "oco": "62cbd560-baa3-11e6-a645-0efbbd423d0b",
+    "entryPrice": 758.4,
+    "entryPrices": [
+      758.4
+    ],
+    "entryAmounts": [
+      758.4
+    ],
+    "entryAmount": 0,
+    "commission": 10000,
+    "reward": -2500,
+    "cushion": 1,
+    "reservedTicks": 2,
+    "crossMargin": false
+  }
+]
+
+```
+<a name="closedorder"></a>
+## GET /closedorder
+### Request
+```JSON
+{
+  "method": "GET",
   "uri": "/api/closedorder?instrument=BTC1",
   "nonce": 1481651130426
 }
