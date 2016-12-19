@@ -1,3 +1,78 @@
+<a name="createorder"></a>
+## POST /order
+### Request
+```JSON
+[  
+   "POST /order",
+   {  
+      "headers":{  
+         "requestid":"7ad8b572-0b4b-4ea2-a2fb-261130ec5b13",
+         "authorization":"HMAC mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd:7c3fa2fb0702bf1e4f9a94ca6c48cc250d95e078b42c339307096fbe679e2c84"
+      },
+      "method":"POST",
+      "uri":"/order",
+      "params":{  
+         "instrument":"BTC1"
+      },
+      "body":[  
+         {  
+            "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
+            "side":"sell",
+            "quantity":1,
+            "price":790,
+            "orderType":"LMT",
+            "clientid":"de12c110-c616-11e6-8cd0-fbf50c0d0231",
+            "stopPrice":30.6,
+            "crossMargin":false,
+            "targetPrice":"NONE",
+            "postOnly":false,
+            "instrument":"BTC1"
+         }
+      ],
+      "nonce":1482171221212,
+      "current":1482171219873
+   }
+]
+```
+### Response
+```JSON
+[  
+   "order_add",
+   {  
+      "result":[  
+         {  
+            "uuid":"de730980-c616-11e6-948a-14e8eedc81d8",
+            "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
+            "side":"sell",
+            "quantity":1,
+            "filled":0,
+            "cancelled":0,
+            "price":790,
+            "averagePrice":0,
+            "entryTime":1482171220504726,
+            "eventTime":1482171220504726,
+            "status":"open",
+            "entryOrder":{  
+
+            },
+            "orderType":"LMT",
+            "stopPrice":30.6,
+            "targetPrice":"NONE",
+            "clientid":"de12c110-c616-11e6-8cd0-fbf50c0d0231",
+            "instrument":"BTC1",
+            "commission":10000,
+            "reward":-2500,
+            "cushion":1,
+            "reservedTicks":2,
+            "crossMargin":false
+         }
+      ],
+      "methodName":"createOrders",
+      "requestid":"7ad8b572-0b4b-4ea2-a2fb-261130ec5b13",
+      "topic":"order_add"
+   }
+]
+```
 <a name="chart"></a>
 ## GET /chart
 ### Request
