@@ -85,7 +85,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |Method|Rest Endpoint|Description|
 |---|---|---|
 |GET|[/info](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#info)|Get Exchange information|
-|GET|/api|Get programmatically generated api endpoints|
+|GET|[/api](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec)|Get programmatically generated api endpoints|
 |GET|[/config](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#config)|General Exchange configuration|
 |GET|[/chart/5?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#chart)| Get chart info for instrument BTC1|
 |GET|[/spec](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#spec)|Get contract specs for all exchange traded instruments|
