@@ -1,3 +1,41 @@
+<a name="deleteorder"></a>
+## POST /order
+### Request
+```JSON
+[  
+   "DELETE /order",
+   {  
+      "headers":{  
+         "requestid":"12ddc14b-4515-4361-846e-8bfbdd0c4951",
+         "authorization":"HMAC mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd:fbe7496da2d6f82657d15ad2bf997ca778704f814d8e4601159f4a5519d885e4"
+      },
+      "method":"DELETE",
+      "uri":"/order",
+      "params":{  
+         "instrument":"BTC1"
+      },
+      "body":[  
+         "adcb4c70-b72a-11e6-9b68-be1cfc0a27e0"
+      ],
+      "nonce":1482347623909,
+      "current":1482347622820
+   }
+]
+```
+### Response
+```JSON
+[  
+   "order_del",
+   {  
+      "result":[  
+         "adcb4c70-b72a-11e6-9b68-be1cfc0a27e0"
+      ],
+      "methodName":"cancelOrder",
+      "requestid":"12ddc14b-4515-4361-846e-8bfbdd0c4951",
+      "topic":"order_del"
+   }
+]
+```
 <a name="createorder"></a>
 ## POST /order
 ### Request
