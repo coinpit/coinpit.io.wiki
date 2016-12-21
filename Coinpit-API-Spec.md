@@ -1,3 +1,102 @@
+<a name="cancelallorders"></a>
+## PATCH /order
+### Request
+```JSON
+[  
+   "PATCH /order",
+   {  
+      "headers":{  
+         "requestid":"92569941-69d6-4c86-bafc-694558157a48",
+         "authorization":"HMAC mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd:0d83676173fe248c8a765d86a551e827e1afe7749a688a836e957a7fde510d69"
+      },
+      "method":"PATCH",
+      "uri":"/order",
+      "params":{  
+         "instrument":"BTC1"
+      },
+      "body":[  
+         {  
+            "op":"remove",
+            "path":"/19b3a371-c7b5-11e6-a305-6ee5416bea55"
+         },
+         {  
+            "op":"remove",
+            "path":"/0d71f940-c7b5-11e6-9906-9cd1c95275e5"
+         }
+      ],
+      "nonce":1482349148300,
+      "current":1482349147200
+   }
+]
+```
+### Response
+```JSON
+[  
+   "order_cancelled",
+   [  
+      {  
+         "uuid":"19b3a371-c7b5-11e6-a305-6ee5416bea55",
+         "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
+         "side":"sell",
+         "quantity":1,
+         "filled":0,
+         "cancelled":1,
+         "price":822,
+         "averagePrice":0,
+         "entryTime":1482349131560040,
+         "eventTime":1482349148350323,
+         "status":"cancelled",
+         "entryOrder":{  
+
+         },
+         "orderType":"LMT",
+         "stopPrice":7.2,
+         "targetPrice":"NONE",
+         "clientid":"190b2e70-c7b5-11e6-b448-dd6f939b944c",
+         "instrument":"BTC1",
+         "commission":10000,
+         "reward":-2500,
+         "cushion":1,
+         "reservedTicks":2,
+         "crossMargin":false
+      }
+   ]
+]
+
+[  
+   "order_cancelled",
+   [  
+      {  
+         "uuid":"0d71f940-c7b5-11e6-9906-9cd1c95275e5",
+         "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
+         "side":"sell",
+         "quantity":1,
+         "filled":0,
+         "cancelled":1,
+         "price":822,
+         "averagePrice":0,
+         "entryTime":1482349110996624,
+         "eventTime":1482349148383499,
+         "status":"cancelled",
+         "entryOrder":{  
+
+         },
+         "orderType":"LMT",
+         "stopPrice":7.2,
+         "targetPrice":"NONE",
+         "clientid":"0cc390d0-c7b5-11e6-b448-dd6f939b944c",
+         "instrument":"BTC1",
+         "commission":10000,
+         "reward":-2500,
+         "cushion":1,
+         "reservedTicks":2,
+         "crossMargin":false
+      }
+   ]
+]
+
+
+```
 <a name="updateorder"></a>
 ## PUT /order
 ### Request
