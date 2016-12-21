@@ -101,7 +101,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |POST|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#createorder)|Create order|
 |PUT|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#updateorder)|Update Order|
 |DELETE|[/order/:uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#deleteorder)|Delete a specific order|
-|DELETE|/order|Cancel all orders|
+|DELETE|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#cancelallorders)|Cancel all orders|
 
 #### Closed Orders
 
