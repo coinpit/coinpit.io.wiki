@@ -1,5 +1,77 @@
+<a name="updateorder"></a>
+## PUT /order
+### Request
+```JSON
+[  
+   "PUT /order",
+   {  
+      "headers":{  
+         "requestid":"f91e424a-978f-4cd2-9f14-02e21d914908",
+         "authorization":"HMAC mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd:26751dd64f75523257a3aeda5f2d59e68f4322500bcbc4beaa8ad27754ddd62b"
+      },
+      "method":"PUT",
+      "uri":"/order",
+      "params":{  
+         "instrument":"BTC1"
+      },
+      "body":{  
+         "orders":[  
+            {  
+               "uuid":"503eb8a0-c7b3-11e6-a1d4-539d1cb6cbbc",
+               "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
+               "price":814.8
+            }
+         ]
+      },
+      "nonce":1482348434637,
+      "current":1482348433200
+   }
+]
+```
+### Response
+```JSON
+[  
+   "order_update",
+   {  
+      "result":[  
+         {  
+            "uuid":"503eb8a0-c7b3-11e6-a1d4-539d1cb6cbbc",
+            "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
+            "side":"sell",
+            "quantity":1,
+            "filled":0,
+            "cancelled":0,
+            "price":814.8,
+            "averagePrice":0,
+            "entryTime":1482348434328077,
+            "eventTime":1482348364074468,
+            "status":"open",
+            "entryOrder":{  
+               "50192f40-c7b3-11e6-ba51-b8bd8cf25f84":1
+            },
+            "orderType":"STP",
+            "stopPrice":7.2,
+            "targetPrice":"NONE",
+            "instrument":"BTC1",
+            "oco":"503eb8a1-c7b3-11e6-bbb6-4029c20f8e39",
+            "maxStop":814,
+            "entryPrice":822.3,
+            "entryAmount":822.3,
+            "commission":10000,
+            "reward":-2500,
+            "cushion":1,
+            "reservedTicks":2,
+            "crossMargin":false
+         }
+      ],
+      "methodName":"updateOrders",
+      "requestid":"f91e424a-978f-4cd2-9f14-02e21d914908",
+      "topic":"order_update"
+   }
+]
+```
 <a name="deleteorder"></a>
-## POST /order
+## DELETE /order
 ### Request
 ```JSON
 [  
