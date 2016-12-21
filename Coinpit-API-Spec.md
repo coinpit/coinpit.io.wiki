@@ -32,70 +32,29 @@
 ### Response
 ```JSON
 [  
-   "order_cancelled",
-   [  
-      {  
-         "uuid":"19b3a371-c7b5-11e6-a305-6ee5416bea55",
-         "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
-         "side":"sell",
-         "quantity":1,
-         "filled":0,
-         "cancelled":1,
-         "price":822,
-         "averagePrice":0,
-         "entryTime":1482349131560040,
-         "eventTime":1482349148350323,
-         "status":"cancelled",
-         "entryOrder":{  
-
+   "order_patch",
+   {  
+      "result":[  
+         {  
+            "op":"remove",
+            "path":"/19b3a371-c7b5-11e6-a305-6ee5416bea55",
+            "response":[  
+               "19b3a371-c7b5-11e6-a305-6ee5416bea55"
+            ]
          },
-         "orderType":"LMT",
-         "stopPrice":7.2,
-         "targetPrice":"NONE",
-         "clientid":"190b2e70-c7b5-11e6-b448-dd6f939b944c",
-         "instrument":"BTC1",
-         "commission":10000,
-         "reward":-2500,
-         "cushion":1,
-         "reservedTicks":2,
-         "crossMargin":false
-      }
-   ]
+         {  
+            "op":"remove",
+            "path":"/0d71f940-c7b5-11e6-9906-9cd1c95275e5",
+            "response":[  
+               "0d71f940-c7b5-11e6-9906-9cd1c95275e5"
+            ]
+         }
+      ],
+      "methodName":"patchOrders",
+      "requestid":"92569941-69d6-4c86-bafc-694558157a48",
+      "topic":"order_patch"
+   }
 ]
-
-[  
-   "order_cancelled",
-   [  
-      {  
-         "uuid":"0d71f940-c7b5-11e6-9906-9cd1c95275e5",
-         "userid":"mfxWFDho5Aa2TTnxKRZNRgBED6GP8C9gDd",
-         "side":"sell",
-         "quantity":1,
-         "filled":0,
-         "cancelled":1,
-         "price":822,
-         "averagePrice":0,
-         "entryTime":1482349110996624,
-         "eventTime":1482349148383499,
-         "status":"cancelled",
-         "entryOrder":{  
-
-         },
-         "orderType":"LMT",
-         "stopPrice":7.2,
-         "targetPrice":"NONE",
-         "clientid":"0cc390d0-c7b5-11e6-b448-dd6f939b944c",
-         "instrument":"BTC1",
-         "commission":10000,
-         "reward":-2500,
-         "cushion":1,
-         "reservedTicks":2,
-         "crossMargin":false
-      }
-   ]
-]
-
-
 ```
 <a name="updateorder"></a>
 ## PUT /order
