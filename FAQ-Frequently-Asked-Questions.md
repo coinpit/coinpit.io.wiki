@@ -26,7 +26,7 @@ Unsettled P&L is settled everyday at 3:15 UTC. The settlement transaction confir
 
 Occasionally some of the P&L is not settled due to dust outputs or other reasons. This amount is usually settled on the next day
 
-## Trouble clearing margin
+## Q: Trouble clearing margin
 
 Is there an error message? Can you tell us your margin account address?
 
