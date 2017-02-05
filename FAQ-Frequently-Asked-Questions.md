@@ -25,3 +25,14 @@ Your balances come straight from the blockchain (not from coinpit servers). You 
 Unsettled P&L is settled everyday at 3:15 UTC. The settlement transaction confirms usually within 30 mins and is ready for withdrawal.
 
 Occasionally some of the P&L is not settled due to dust outputs or other reasons. This amount is usually settled on the next day
+
+## Trouble clearing margin
+
+Is there an error message? Can you tell us your margin account address?
+
+Possible causes are:
+
+1. You have open positions and orders that prevent transferring the amount you want. By default the UI fills in the max amount that can be transferred.
+1. Your balance on margin account is unconfirmed. ("Unconfirmed" is highlighted and non-zero). Once its confirmed you can try again. 
+1. The amount has been transferred but waiting confirmation on bitcoin network.
+
