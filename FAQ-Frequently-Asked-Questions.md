@@ -28,8 +28,6 @@ Occasionally some of the P&L is not settled due to dust outputs or other reasons
 
 ## Q: Trouble clearing margin
 
-Is there an error message? Can you tell us your margin account address?
-
 Possible causes are:
 
 1. You have open positions and orders that prevent transferring the amount you want. By default the UI fills in the max amount that can be transferred.
