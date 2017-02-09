@@ -9,7 +9,7 @@ Zero knowledge Authentication avoids setting session cookies and eliminates the 
 
 ### Overview
 
-Loginless requires you to set the Authorization header in HTTP:
+Loginless requires you to set the Authorization header in HTTP for protected endpoints:
 
 #### Authorization \<user_id\>:\<hmac\>
 
