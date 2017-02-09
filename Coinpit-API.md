@@ -84,11 +84,9 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/info](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#info)|Get Exchange information|
-|GET|[/api](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec)|Get programmatically generated api endpoints|
-|GET|[/config](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#config)|General Exchange configuration|
-|GET|[/chart/5?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#chart)| Get chart info for instrument BTC1|
-|GET|[/spec](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#spec)|Get contract specs for all exchange traded instruments|
+|GET|[/api/v1/all/info](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#info)|Get Exchange information|
+|GET|[/api/v1/all/config](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#config)|General Exchange configuration|
+|GET|[/api/v1/all/spec](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#spec)|Get contract specs for all exchange traded instruments|
 
 ### Protected REST API endpoints
 
@@ -96,51 +94,49 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#order)|Get all my open orders|
-|GET|/order/:uuid|Get a specific order|
-|POST|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#createorder)|Create order|
-|PUT|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#updateorder)|Update Order|
-|DELETE|[/order/:uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#deleteorder)|Delete a specific order|
-|DELETE|[/order](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#cancelallorders)|Cancel all orders|
+|GET|[/api/v1/contract/BTC1/chart/5](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#chart)| Get chart info for instrument BTC1|
+|GET|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#order)|Get all my open orders|
+|GET|/api/v1/contract/BTC1/order/:uuid|Get a specific order|
+|POST|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#createorder)|Create order|
+|PUT|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#updateorder)|Update Order|
+|DELETE|[/api/v1/contract/BTC1/order/open/:uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#deleteorder)|Delete a specific order|
+|DELETE|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#cancelallorders)|Cancel all orders|
 
 #### Closed Orders
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/closedorder](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#closedorder)|Get all my closed orders|
-|GET|/closedorder/:uuid|Get specific closed order|
+|GET|[/api/v1/contract/BTC1/order/closed?after=uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#closedorder)|Get my closed orders after a particular uuid. if uuid not provided, latest set of orders are returned|
 
 #### Cancelled Orders
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/cancelledorder](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#cancelledorder)|Get all my cancelled orders|
-|GET|/cancelledorder/:uuid|Get specific cancelled order|
-
+|GET|[/api/v1/contract/BTC1/order/cancelled?after=uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#cancelledorder)|Get my cancelled orders after a particular uuid. if uuid not provided, latest set of orders are returned|
 #### Order Book
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/orderbook?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#orderbook) |Get order book|
+|GET|[/api/v1/contract/BTC1/orderbook](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#orderbook) |Get order book|
 
 #### Recent Trades
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/trade?instrument=BTC1](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#trade)|Get recent trades|
+|GET|[/api/v1/contract/BTC1/trade](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#trade)|Get recent trades|
 
 #### Margin, Position, P&L, open orders
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/userdetails](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#userdetails)|
+|GET|[/api/v1/account/userdetails](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#userdetails)|
 
 #### Margin
 
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/margin](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#margin)|Get balance in margin account|
-|POST|/margin|Move coins from multisig to Margin account|
-|DELETE|/margin/:amount|Move specified amount of coins from margin account to multisig account|
+|GET|[/api/v1/account/margin](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#margin)|Get balance in margin account|
+|POST|/api/v1/account/margin|Move coins from multisig to Margin account|
+|DELETE|/api/v1/account/margin/:amount|Move specified amount of coins from margin account to multisig account|
 
 #### Position
 |Method|Rest Endpoint|Description|
@@ -150,17 +146,10 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 #### P&L
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/pnl](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#pnl)|Get My P&L info|
+|GET|[/api/v1/account/pnl](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#pnl)|Get My P&L info|
 
 #### Multisig Account functions
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/withdrawtx](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#withdrawtx)||
-|GET|[/recoverytx](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#recoverytx)|Get Server signed Multisig account Recovery TX|
-
-#### Error details
-
-|Method|Rest Endpoint|Description|
-|---|---|---|
-|GET|/error/:uuid|Get Error info|
-
+|GET|[/api/v1/account/withdrawtx](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#withdrawtx)||
+|GET|[/api/v1/account/recoverytx](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#recoverytx)|Get Server signed Multisig account Recovery TX|
