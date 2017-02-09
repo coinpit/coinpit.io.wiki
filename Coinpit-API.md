@@ -15,7 +15,7 @@ Loginless requires you to set the Authorization header in HTTP:
 
 ```
 Authorization HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk:0a9448430e631022ca75425805072ce7bad9d1f8229373fe64a479ab98a50ab3
-nonce 1478041315653
+Nonce 1478041315653
 ```
 
 ### Setup ECDH
@@ -36,10 +36,10 @@ GET api/v1/auth/038657d14c91aef4c7b2b117cfd1ee18fb7a9e0b248f8168f16b1bad63f9e7df
 }
 ```
 
-You also get the server clock in the server-time header. If your client does not have an accurate clock or you are on an unusually slow network connection, you can compute the skew and apply it to all future requests.
+You also get the server clock in the Server-Time header. If your client does not have an accurate clock or you are on an unusually slow network connection, you can compute the skew and apply it to all future requests.
 
 ```
-server-time 1478041315780
+Server-Time 1478041315780
 ```
 
 ### Compute Shared Secret
@@ -64,7 +64,7 @@ sharedSecret = ECDH(myPrivateKey, serverPublicKey)
 ### Send request using Authorization and nonce headers
 
 ```
-curl -H 'Authorization: HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk:0a9448430e631022ca75425805072ce7bad9d1f8229373fe64a479ab98a50ab3' -H 'nonce 1478041315653' https://live.coinpit.me/api/v1/contract/BTC1/order/open
+curl -H 'Authorization: HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk:0a9448430e631022ca75425805072ce7bad9d1f8229373fe64a479ab98a50ab3' -H 'Nonce 1478041315653' https://live.coinpit.me/api/v1/contract/BTC1/order/open
 ```
 
 ## API endpoints
