@@ -11,15 +11,6 @@ Zero knowledge Authentication avoids setting session cookies and eliminates the 
 
 Loginless requires you to set the Authorization header in HTTP:
 
-#### Authorization \<user_id\>
-
-```
-Authorization HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk
-nonce 1478041315653
-```
-
-For protected resources, you also need an HMAC
-
 #### Authorization \<user_id\>:\<hmac\>
 
 ```
@@ -31,10 +22,12 @@ nonce 1478041315653
 
 Getting the corresponding public address of the server for your personal public address:
 
-GET /auth/\<my_public_key\>
+GET /api/v1/auth/:my_public_key
 
 ```
-GET /auth/038657d14c91aef4c7b2b117cfd1ee18fb7a9e0b248f8168f16b1bad63f9e7df37
+Authorization HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk
+
+GET api/v1/auth/038657d14c91aef4c7b2b117cfd1ee18fb7a9e0b248f8168f16b1bad63f9e7df37
 
 {
 "serverPublicKey": "03133b6286431a0a5251a464ced4a5dbf156e8631a01cdadda9e6fd448bfc7eda7"
@@ -43,10 +36,10 @@ GET /auth/038657d14c91aef4c7b2b117cfd1ee18fb7a9e0b248f8168f16b1bad63f9e7df37
 }
 ```
 
-You also get the server clock in the request-received header. If your client does not have an accurate clock or you are on an unusually slow network connection, you can compute the skew and apply it to all future requests.
+You also get the server clock in the server-time header. If your client does not have an accurate clock or you are on an unusually slow network connection, you can compute the skew and apply it to all future requests.
 
 ```
-request-received 1478041315780
+server-time 1478041315780
 ```
 
 ### Compute Shared Secret
@@ -56,7 +49,7 @@ request-received 1478041315780
 sharedSecret = ECDH(myPrivateKey, serverPublicKey)
 ```
 
-### Use HMAC authorization for all subsequent requests and generate Authorization
+### Compute HMAC authorization for all subsequent requests
 
 ```javascript
  function getAuthorization(userId, secret, method, uri, body, nonce) {
@@ -71,14 +64,14 @@ sharedSecret = ECDH(myPrivateKey, serverPublicKey)
 ### Send request using Authorization and nonce headers
 
 ```
-curl -H 'Authorization: HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk:0a9448430e631022ca75425805072ce7bad9d1f8229373fe64a479ab98a50ab3' -H 'nonce 1478041315653' https://live.coinpit.me/api/order
+curl -H 'Authorization: HMAC mvuQJYbLDDMKsNtr2KLV6fqeYj5Zis1Xdk:0a9448430e631022ca75425805072ce7bad9d1f8229373fe64a479ab98a50ab3' -H 'nonce 1478041315653' https://live.coinpit.me/api/v1/contract/BTC1/order/open
 ```
 
 ## API endpoints
 
-In the examples below parameters are preceded by colon(:) For example, GET /order/:uuid would be accessed as
+In the examples below parameters are preceded by colon(:) For example, GET /api/v1/contract/:symbol/order/:uuid would be accessed as
 ```
-GET /order/123e4567-e89b-12d3-a456-426655440000
+GET /api/v1/contract/BTC1/order/123e4567-e89b-12d3-a456-426655440000
 ```
 ### Unprotected REST API endpoints
 
@@ -96,7 +89,7 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |---|---|---|
 |GET|[/api/v1/contract/BTC1/chart/5](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#chart)| Get chart info for instrument BTC1|
 |GET|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#order)|Get all my open orders|
-|GET|/api/v1/contract/BTC1/order/:uuid|Get a specific order|
+|GET|[/api/v1/contract/BTC1/order/:uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#order)|Get a specific order|
 |POST|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#createorder)|Create order|
 |PUT|[/api/v1/contract/BTC1/order/open](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#updateorder)|Update Order|
 |DELETE|[/api/v1/contract/BTC1/order/open/:uuid](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#deleteorder)|Delete a specific order|
@@ -135,13 +128,13 @@ GET /order/123e4567-e89b-12d3-a456-426655440000
 |Method|Rest Endpoint|Description|
 |---|---|---|
 |GET|[/api/v1/account/margin](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#margin)|Get balance in margin account|
-|POST|/api/v1/account/margin|Move coins from multisig to Margin account|
-|DELETE|/api/v1/account/margin/:amount|Move specified amount of coins from margin account to multisig account|
+|POST|[/api/v1/account/margin](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#margin)|Move coins from multisig to Margin account|
+|DELETE|[/api/v1/account/margin/:amount](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#margin)|Move specified amount of coins from margin account to multisig account|
 
 #### Position
 |Method|Rest Endpoint|Description|
 |---|---|---|
-|GET|[/position](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#position)|Get all open positions|
+|GET|[/api/v1/account/position](https://github.com/coinpit/coinpit.io/wiki/Coinpit-API-Spec#position)|Get all open positions|
 
 #### P&L
 |Method|Rest Endpoint|Description|
